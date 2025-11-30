@@ -1,0 +1,7 @@
+{
+  "name": "Smart School QR Attendance",
+  "description": "A logic-focused attendance system featuring OCR-based student registration, real QR code generation, and camera-based scanning for automated attendance tracking.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
